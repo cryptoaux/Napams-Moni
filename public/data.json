@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T02:40:30.981Z",
+  "updatedAt": "2026-12-15T22:07:52.764Z",
   "totalCompanies": 20,
   "totalApplications": 42,
   "companies": [
@@ -1160,8 +1160,8 @@
           "appID": "479245",
           "name": "NAAVA BROWN BATHING SOAP",
           "product": "NAAVA BROWN BATHING SOAP",
-          "currentStatus": "Approval",
-          "currentStatusColor": "YELLOW",
+          "currentStatus": "Laboratory",
+          "currentStatusColor": "GREEN",
           "stages": [
             {
               "name": "Submission",
@@ -1237,17 +1237,17 @@
             },
             {
               "name": "Approval",
-              "color": "YELLOW",
-              "napamsDescription": "text-white border-none badge rounded-pill bg-warning m-2 mr-2 p-3 col-5",
+              "color": "GREEN",
+              "napamsDescription": "text-white border-none badge rounded-pill bg-primary m-2 mr-2 p-3 col-5",
               "status": "",
               "duration": "",
               "trackingApplicationStage": 2024,
-              "currentStageSet": true
+              "currentStageSet": false
             },
             {
               "name": "Approved",
-              "color": "RED",
-              "napamsDescription": "text-white border-none badge rounded-pill bg-danger m-2 mr-2 p-3 col-5",
+              "color": "GREEN",
+              "napamsDescription": "text-white border-none badge rounded-pill bg-primary m-2 mr-2 p-3 col-5",
               "status": "",
               "duration": "",
               "trackingApplicationStage": 16,
@@ -5904,8 +5904,8 @@
       "appID": "479245",
       "name": "NAAVA BROWN BATHING SOAP",
       "product": "NAAVA BROWN BATHING SOAP",
-      "currentStatus": "Approval",
-      "currentStatusColor": "YELLOW",
+      "currentStatus": "Laboratory",
+      "currentStatusColor": "GREEN",
       "stages": [
         {
           "name": "Submission",
@@ -5981,17 +5981,17 @@
         },
         {
           "name": "Approval",
-          "color": "YELLOW",
-          "napamsDescription": "text-white border-none badge rounded-pill bg-warning m-2 mr-2 p-3 col-5",
+          "color": "GREEN",
+          "napamsDescription": "text-white border-none badge rounded-pill bg-primary m-2 mr-2 p-3 col-5",
           "status": "",
           "duration": "",
           "trackingApplicationStage": 2024,
-          "currentStageSet": true
+          "currentStageSet": false
         },
         {
           "name": "Approved",
-          "color": "RED",
-          "napamsDescription": "text-white border-none badge rounded-pill bg-danger m-2 mr-2 p-3 col-5",
+          "color": "GREEN",
+          "napamsDescription": "text-white border-none badge rounded-pill bg-primary m-2 mr-2 p-3 col-5",
           "status": "",
           "duration": "",
           "trackingApplicationStage": 16,
