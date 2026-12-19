@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T06:57:47.493Z",
+  "updatedAt": "2026-12-19T12:53:34.760Z",
   "totalCompanies": 20,
   "totalApplications": 42,
   "companies": [
@@ -3095,7 +3095,7 @@
           "appID": "493798",
           "name": "TERSLY BAKED OAT BITES",
           "product": "TERSLY BAKED OAT BITES",
-          "currentStatus": "Vetting",
+          "currentStatus": "Approval",
           "currentStatusColor": "YELLOW",
           "stages": [
             {
@@ -3118,17 +3118,17 @@
             },
             {
               "name": "Vetting",
-              "color": "YELLOW",
-              "napamsDescription": "text-white border-none badge rounded-pill bg-warning m-2 mr-2 p-3 col-5",
+              "color": "GREEN",
+              "napamsDescription": "text-white border-none badge rounded-pill bg-primary m-2 mr-2 p-3 col-5",
               "status": "",
               "duration": " (471/20 Days)",
               "trackingApplicationStage": 9,
-              "currentStageSet": true
+              "currentStageSet": false
             },
             {
               "name": "Internal Review",
-              "color": "RED",
-              "napamsDescription": "text-white border-none badge rounded-pill bg-danger m-2 mr-2 p-3 col-5",
+              "color": "GREEN",
+              "napamsDescription": "text-white border-none badge rounded-pill bg-primary m-2 mr-2 p-3 col-5",
               "status": "",
               "duration": " (479/20 Days)",
               "trackingApplicationStage": 5039,
@@ -3136,8 +3136,8 @@
             },
             {
               "name": "DOSSIER REVIEW CLEARANCE",
-              "color": "RED",
-              "napamsDescription": "text-white border-none badge rounded-pill bg-danger m-2 mr-2 p-3 col-5",
+              "color": "GREEN",
+              "napamsDescription": "text-white border-none badge rounded-pill bg-primary m-2 mr-2 p-3 col-5",
               "status": "",
               "duration": " (39/40 Days)",
               "trackingApplicationStage": 5038,
@@ -3163,8 +3163,8 @@
             },
             {
               "name": "Product Safety Report",
-              "color": "RED",
-              "napamsDescription": "text-white border-none badge rounded-pill bg-danger m-2 mr-2 p-3 col-5",
+              "color": "GREEN",
+              "napamsDescription": "text-white border-none badge rounded-pill bg-primary m-2 mr-2 p-3 col-5",
               "status": "",
               "duration": "",
               "trackingApplicationStage": 3039,
@@ -3172,12 +3172,12 @@
             },
             {
               "name": "Approval",
-              "color": "RED",
-              "napamsDescription": "text-white border-none badge rounded-pill bg-danger m-2 mr-2 p-3 col-5",
+              "color": "YELLOW",
+              "napamsDescription": "text-white border-none badge rounded-pill bg-warning m-2 mr-2 p-3 col-5",
               "status": "",
               "duration": "",
               "trackingApplicationStage": 2024,
-              "currentStageSet": false
+              "currentStageSet": true
             },
             {
               "name": "Approved",
@@ -7791,7 +7791,7 @@
       "appID": "493798",
       "name": "TERSLY BAKED OAT BITES",
       "product": "TERSLY BAKED OAT BITES",
-      "currentStatus": "Vetting",
+      "currentStatus": "Approval",
       "currentStatusColor": "YELLOW",
       "stages": [
         {
@@ -7814,17 +7814,17 @@
         },
         {
           "name": "Vetting",
-          "color": "YELLOW",
-          "napamsDescription": "text-white border-none badge rounded-pill bg-warning m-2 mr-2 p-3 col-5",
+          "color": "GREEN",
+          "napamsDescription": "text-white border-none badge rounded-pill bg-primary m-2 mr-2 p-3 col-5",
           "status": "",
           "duration": " (471/20 Days)",
           "trackingApplicationStage": 9,
-          "currentStageSet": true
+          "currentStageSet": false
         },
         {
           "name": "Internal Review",
-          "color": "RED",
-          "napamsDescription": "text-white border-none badge rounded-pill bg-danger m-2 mr-2 p-3 col-5",
+          "color": "GREEN",
+          "napamsDescription": "text-white border-none badge rounded-pill bg-primary m-2 mr-2 p-3 col-5",
           "status": "",
           "duration": " (479/20 Days)",
           "trackingApplicationStage": 5039,
@@ -7832,8 +7832,8 @@
         },
         {
           "name": "DOSSIER REVIEW CLEARANCE",
-          "color": "RED",
-          "napamsDescription": "text-white border-none badge rounded-pill bg-danger m-2 mr-2 p-3 col-5",
+          "color": "GREEN",
+          "napamsDescription": "text-white border-none badge rounded-pill bg-primary m-2 mr-2 p-3 col-5",
           "status": "",
           "duration": " (39/40 Days)",
           "trackingApplicationStage": 5038,
@@ -7859,8 +7859,8 @@
         },
         {
           "name": "Product Safety Report",
-          "color": "RED",
-          "napamsDescription": "text-white border-none badge rounded-pill bg-danger m-2 mr-2 p-3 col-5",
+          "color": "GREEN",
+          "napamsDescription": "text-white border-none badge rounded-pill bg-primary m-2 mr-2 p-3 col-5",
           "status": "",
           "duration": "",
           "trackingApplicationStage": 3039,
@@ -7868,12 +7868,12 @@
         },
         {
           "name": "Approval",
-          "color": "RED",
-          "napamsDescription": "text-white border-none badge rounded-pill bg-danger m-2 mr-2 p-3 col-5",
+          "color": "YELLOW",
+          "napamsDescription": "text-white border-none badge rounded-pill bg-warning m-2 mr-2 p-3 col-5",
           "status": "",
           "duration": "",
           "trackingApplicationStage": 2024,
-          "currentStageSet": false
+          "currentStageSet": true
         },
         {
           "name": "Approved",
