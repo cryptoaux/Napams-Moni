@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T11:19:29.339Z",
+  "updatedAt": "2026-12-21T20:22:09.459Z",
   "totalCompanies": 20,
   "totalApplications": 42,
   "companies": [
@@ -4233,8 +4233,8 @@
           "companyName": "AFRIAURA PRIME ESSENTIALS LTD",
           "applicationNumber": "NF-CS-596617",
           "appID": "596617",
-          "name": "AFRIAURA PRIME essential car wash liquid soap",
-          "product": "AFRIAURA PRIME essential car wash liquid soap",
+          "name": "AfriAura Car Wash Liquid Soap",
+          "product": "AfriAura Car Wash Liquid Soap",
           "currentStatus": "Vetting",
           "currentStatusColor": "YELLOW",
           "stages": [
@@ -4330,12 +4330,12 @@
             },
             {
               "name": "Compliance Directive",
-              "color": "YELLOW",
-              "napamsDescription": "text-white border-none badge rounded-pill bg-warning m-2 mr-2 p-3 col-5",
+              "color": "GREEN",
+              "napamsDescription": "text-white border-none badge rounded-pill bg-primary m-2 mr-2 p-3 col-5",
               "status": "",
               "duration": "",
               "trackingApplicationStage": 100,
-              "currentStageSet": true
+              "currentStageSet": false
             }
           ]
         },
@@ -8899,8 +8899,8 @@
       "companyName": "AFRIAURA PRIME ESSENTIALS LTD",
       "applicationNumber": "NF-CS-596617",
       "appID": "596617",
-      "name": "AFRIAURA PRIME essential car wash liquid soap",
-      "product": "AFRIAURA PRIME essential car wash liquid soap",
+      "name": "AfriAura Car Wash Liquid Soap",
+      "product": "AfriAura Car Wash Liquid Soap",
       "currentStatus": "Vetting",
       "currentStatusColor": "YELLOW",
       "stages": [
@@ -8996,12 +8996,12 @@
         },
         {
           "name": "Compliance Directive",
-          "color": "YELLOW",
-          "napamsDescription": "text-white border-none badge rounded-pill bg-warning m-2 mr-2 p-3 col-5",
+          "color": "GREEN",
+          "napamsDescription": "text-white border-none badge rounded-pill bg-primary m-2 mr-2 p-3 col-5",
           "status": "",
           "duration": "",
           "trackingApplicationStage": 100,
-          "currentStageSet": true
+          "currentStageSet": false
         }
       ]
     },
