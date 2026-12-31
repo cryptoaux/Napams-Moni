@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T10:43:53.949Z",
+  "updatedAt": "2026-12-31T18:12:50.213Z",
   "totalCompanies": 20,
   "totalApplications": 42,
   "companies": [
@@ -2968,12 +2968,12 @@
             },
             {
               "name": "Compliance Directive",
-              "color": "YELLOW",
-              "napamsDescription": "text-white border-none badge rounded-pill bg-warning m-2 mr-2 p-3 col-5",
+              "color": "GREEN",
+              "napamsDescription": "text-white border-none badge rounded-pill bg-primary m-2 mr-2 p-3 col-5",
               "status": "",
               "duration": "",
               "trackingApplicationStage": 100,
-              "currentStageSet": true
+              "currentStageSet": false
             }
           ]
         },
@@ -3079,12 +3079,12 @@
             },
             {
               "name": "Compliance Directive",
-              "color": "YELLOW",
-              "napamsDescription": "text-white border-none badge rounded-pill bg-warning m-2 mr-2 p-3 col-5",
+              "color": "GREEN",
+              "napamsDescription": "text-white border-none badge rounded-pill bg-primary m-2 mr-2 p-3 col-5",
               "status": "",
               "duration": "",
               "trackingApplicationStage": 100,
-              "currentStageSet": true
+              "currentStageSet": false
             }
           ]
         },
@@ -4233,8 +4233,8 @@
           "companyName": "AFRIAURA PRIME ESSENTIALS LTD",
           "applicationNumber": "NF-CS-596617",
           "appID": "596617",
-          "name": "AfriAura Car Wash Liquid Soap",
-          "product": "AfriAura Car Wash Liquid Soap",
+          "name": "AfriAura Prime Essentials  Car Wash Liquid Soap",
+          "product": "AfriAura Prime Essentials  Car Wash Liquid Soap",
           "currentStatus": "Vetting",
           "currentStatusColor": "YELLOW",
           "stages": [
@@ -4330,12 +4330,12 @@
             },
             {
               "name": "Compliance Directive",
-              "color": "YELLOW",
-              "napamsDescription": "text-white border-none badge rounded-pill bg-warning m-2 mr-2 p-3 col-5",
+              "color": "GREEN",
+              "napamsDescription": "text-white border-none badge rounded-pill bg-primary m-2 mr-2 p-3 col-5",
               "status": "",
               "duration": "",
               "trackingApplicationStage": 100,
-              "currentStageSet": true
+              "currentStageSet": false
             }
           ]
         },
@@ -4455,8 +4455,8 @@
           "companyName": "AFRIAURA PRIME ESSENTIALS LTD",
           "applicationNumber": "NF-CS-586910",
           "appID": "586910",
-          "name": "AfriAura prime essentials MARICEL COOL  airfreshener ",
-          "product": "AfriAura prime essentials MARICEL COOL  airfreshener ",
+          "name": "Afri Aura Prime Essentials Airfreshner(ROSE)",
+          "product": "Afri Aura Prime Essentials Airfreshner(ROSE)",
           "currentStatus": "Vetting",
           "currentStatusColor": "YELLOW",
           "stages": [
@@ -4552,12 +4552,12 @@
             },
             {
               "name": "Compliance Directive",
-              "color": "YELLOW",
-              "napamsDescription": "text-white border-none badge rounded-pill bg-warning m-2 mr-2 p-3 col-5",
+              "color": "GREEN",
+              "napamsDescription": "text-white border-none badge rounded-pill bg-primary m-2 mr-2 p-3 col-5",
               "status": "",
               "duration": "",
               "trackingApplicationStage": 100,
-              "currentStageSet": true
+              "currentStageSet": false
             }
           ]
         },
@@ -4566,8 +4566,8 @@
           "companyName": "AFRIAURA PRIME ESSENTIALS LTD",
           "applicationNumber": "NF-CS-586939",
           "appID": "586939",
-          "name": "afriaura prime essentials LEMVIX AURA dish washing liquid",
-          "product": "afriaura prime essentials LEMVIX AURA dish washing liquid",
+          "name": "Afri Aura Prime Essentials Dish washing Liquid",
+          "product": "Afri Aura Prime Essentials Dish washing Liquid",
           "currentStatus": "Vetting",
           "currentStatusColor": "YELLOW",
           "stages": [
@@ -4663,12 +4663,12 @@
             },
             {
               "name": "Compliance Directive",
-              "color": "YELLOW",
-              "napamsDescription": "text-white border-none badge rounded-pill bg-warning m-2 mr-2 p-3 col-5",
+              "color": "GREEN",
+              "napamsDescription": "text-white border-none badge rounded-pill bg-primary m-2 mr-2 p-3 col-5",
               "status": "",
               "duration": "",
               "trackingApplicationStage": 100,
-              "currentStageSet": true
+              "currentStageSet": false
             }
           ]
         },
@@ -4677,8 +4677,8 @@
           "companyName": "AFRIAURA PRIME ESSENTIALS LTD",
           "applicationNumber": "NF-CS-592319",
           "appID": "592319",
-          "name": "afriaura prime essentials NAVEEN DEW  air freshener",
-          "product": "afriaura prime essentials NAVEEN DEW  air freshener",
+          "name": "Afri Aura Prime Essentials Airfreshner (Lavender)",
+          "product": "Afri Aura Prime Essentials Airfreshner (Lavender)",
           "currentStatus": "Vetting",
           "currentStatusColor": "YELLOW",
           "stages": [
@@ -4774,12 +4774,12 @@
             },
             {
               "name": "Compliance Directive",
-              "color": "YELLOW",
-              "napamsDescription": "text-white border-none badge rounded-pill bg-warning m-2 mr-2 p-3 col-5",
+              "color": "GREEN",
+              "napamsDescription": "text-white border-none badge rounded-pill bg-primary m-2 mr-2 p-3 col-5",
               "status": "",
               "duration": "",
               "trackingApplicationStage": 100,
-              "currentStageSet": true
+              "currentStageSet": false
             }
           ]
         }
@@ -7664,12 +7664,12 @@
         },
         {
           "name": "Compliance Directive",
-          "color": "YELLOW",
-          "napamsDescription": "text-white border-none badge rounded-pill bg-warning m-2 mr-2 p-3 col-5",
+          "color": "GREEN",
+          "napamsDescription": "text-white border-none badge rounded-pill bg-primary m-2 mr-2 p-3 col-5",
           "status": "",
           "duration": "",
           "trackingApplicationStage": 100,
-          "currentStageSet": true
+          "currentStageSet": false
         }
       ]
     },
@@ -7775,12 +7775,12 @@
         },
         {
           "name": "Compliance Directive",
-          "color": "YELLOW",
-          "napamsDescription": "text-white border-none badge rounded-pill bg-warning m-2 mr-2 p-3 col-5",
+          "color": "GREEN",
+          "napamsDescription": "text-white border-none badge rounded-pill bg-primary m-2 mr-2 p-3 col-5",
           "status": "",
           "duration": "",
           "trackingApplicationStage": 100,
-          "currentStageSet": true
+          "currentStageSet": false
         }
       ]
     },
@@ -8899,8 +8899,8 @@
       "companyName": "AFRIAURA PRIME ESSENTIALS LTD",
       "applicationNumber": "NF-CS-596617",
       "appID": "596617",
-      "name": "AfriAura Car Wash Liquid Soap",
-      "product": "AfriAura Car Wash Liquid Soap",
+      "name": "AfriAura Prime Essentials  Car Wash Liquid Soap",
+      "product": "AfriAura Prime Essentials  Car Wash Liquid Soap",
       "currentStatus": "Vetting",
       "currentStatusColor": "YELLOW",
       "stages": [
@@ -8996,12 +8996,12 @@
         },
         {
           "name": "Compliance Directive",
-          "color": "YELLOW",
-          "napamsDescription": "text-white border-none badge rounded-pill bg-warning m-2 mr-2 p-3 col-5",
+          "color": "GREEN",
+          "napamsDescription": "text-white border-none badge rounded-pill bg-primary m-2 mr-2 p-3 col-5",
           "status": "",
           "duration": "",
           "trackingApplicationStage": 100,
-          "currentStageSet": true
+          "currentStageSet": false
         }
       ]
     },
@@ -9121,8 +9121,8 @@
       "companyName": "AFRIAURA PRIME ESSENTIALS LTD",
       "applicationNumber": "NF-CS-586910",
       "appID": "586910",
-      "name": "AfriAura prime essentials MARICEL COOL  airfreshener ",
-      "product": "AfriAura prime essentials MARICEL COOL  airfreshener ",
+      "name": "Afri Aura Prime Essentials Airfreshner(ROSE)",
+      "product": "Afri Aura Prime Essentials Airfreshner(ROSE)",
       "currentStatus": "Vetting",
       "currentStatusColor": "YELLOW",
       "stages": [
@@ -9218,12 +9218,12 @@
         },
         {
           "name": "Compliance Directive",
-          "color": "YELLOW",
-          "napamsDescription": "text-white border-none badge rounded-pill bg-warning m-2 mr-2 p-3 col-5",
+          "color": "GREEN",
+          "napamsDescription": "text-white border-none badge rounded-pill bg-primary m-2 mr-2 p-3 col-5",
           "status": "",
           "duration": "",
           "trackingApplicationStage": 100,
-          "currentStageSet": true
+          "currentStageSet": false
         }
       ]
     },
@@ -9232,8 +9232,8 @@
       "companyName": "AFRIAURA PRIME ESSENTIALS LTD",
       "applicationNumber": "NF-CS-586939",
       "appID": "586939",
-      "name": "afriaura prime essentials LEMVIX AURA dish washing liquid",
-      "product": "afriaura prime essentials LEMVIX AURA dish washing liquid",
+      "name": "Afri Aura Prime Essentials Dish washing Liquid",
+      "product": "Afri Aura Prime Essentials Dish washing Liquid",
       "currentStatus": "Vetting",
       "currentStatusColor": "YELLOW",
       "stages": [
@@ -9329,12 +9329,12 @@
         },
         {
           "name": "Compliance Directive",
-          "color": "YELLOW",
-          "napamsDescription": "text-white border-none badge rounded-pill bg-warning m-2 mr-2 p-3 col-5",
+          "color": "GREEN",
+          "napamsDescription": "text-white border-none badge rounded-pill bg-primary m-2 mr-2 p-3 col-5",
           "status": "",
           "duration": "",
           "trackingApplicationStage": 100,
-          "currentStageSet": true
+          "currentStageSet": false
         }
       ]
     },
@@ -9343,8 +9343,8 @@
       "companyName": "AFRIAURA PRIME ESSENTIALS LTD",
       "applicationNumber": "NF-CS-592319",
       "appID": "592319",
-      "name": "afriaura prime essentials NAVEEN DEW  air freshener",
-      "product": "afriaura prime essentials NAVEEN DEW  air freshener",
+      "name": "Afri Aura Prime Essentials Airfreshner (Lavender)",
+      "product": "Afri Aura Prime Essentials Airfreshner (Lavender)",
       "currentStatus": "Vetting",
       "currentStatusColor": "YELLOW",
       "stages": [
@@ -9440,12 +9440,12 @@
         },
         {
           "name": "Compliance Directive",
-          "color": "YELLOW",
-          "napamsDescription": "text-white border-none badge rounded-pill bg-warning m-2 mr-2 p-3 col-5",
+          "color": "GREEN",
+          "napamsDescription": "text-white border-none badge rounded-pill bg-primary m-2 mr-2 p-3 col-5",
           "status": "",
           "duration": "",
           "trackingApplicationStage": 100,
-          "currentStageSet": true
+          "currentStageSet": false
         }
       ]
     }
